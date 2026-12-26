@@ -41,6 +41,7 @@ projects.
 
 - [AnyList](https://www.anylist.com) - Shared grocery lists with recipes and meal planning.
 - [Bring!](https://www.getbring.com) - Free shared shopping list with item icons, popular in Europe.
+- [Grocery List: By Aisle](https://z-ax.com/grocerylist/) - Android grocery list that sorts items into store aisles automatically, with a free online version that needs no sign-up.
 - [Listonic](https://listonic.com) - Smart shopping list with sharing and price tracking.
 - [OurGroceries](https://www.ourgroceries.com) - Simple shopping list that syncs instantly across the family.
 - [Out of Milk](https://www.outofmilk.com) - Shopping list with pantry tracking and to-dos.
