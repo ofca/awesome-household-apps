@@ -48,6 +48,7 @@ projects.
 ## Chores and To-dos
 
 - [Any.do](https://www.any.do) - To-dos, calendar and grocery list with a family plan.
+- [Chore Chart & Chore Tracker](https://z-ax.com/cleaningschedule/) - Offline Android chore rotation and room-by-room cleaning schedule, no account: each done task passes to the next housemate.
 - [Microsoft To Do](https://to-do.office.com) - Free task manager with shared lists.
 - [TickTick](https://ticktick.com) - To-dos with calendar, habit tracker and focus timer.
 - [Tiimo](https://www.tiimoapp.com) - Visual day planner, popular with neurodivergent people.
