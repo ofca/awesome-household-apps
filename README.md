@@ -31,6 +31,7 @@ projects.
 ## Shared Expenses
 
 - [Honeydue](https://www.honeydue.com) - Finance app for couples with bank sync, bill reminders and a shared budget.
+- [Mint](https://suhopark-icloud.github.io/mint-privacy-policy/app.html) - Shared ledger for couples and small groups on iPhone, synced through iCloud with no ads or separate account. Amounts are in Korean won.
 - [Settle Up](https://settleup.io) - Split costs in groups and on trips, with multiple currencies.
 - [Splid](https://splid.app) - Split group expenses offline, without creating an account.
 - [Spliit](https://spliit.app) - 🔓 Web-first, open-source alternative to Splitwise.
